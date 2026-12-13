@@ -1,0 +1,19 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# secrets / session
+cookies.txt
+*.cookies
+.env
+
+# downloads
+uc_download/
+*.part
+*.mp4
+*.mkv
